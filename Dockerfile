@@ -7,7 +7,7 @@ COPY frontend/index.html frontend/vite.config.js ./
 COPY frontend/src ./src
 RUN npm run build
 
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 COPY --from=ghcr.io/astral-sh/uv:0.13.10 /uv /uvx /bin/
 
